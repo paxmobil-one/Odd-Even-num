@@ -1,21 +1,3 @@
-/*
-C ++ program to display odd numbers from user input
-in both ascending and descending order ..
-Now more complex the user can choose if it odd or 
-even ... and do more than one time ..
-
-Add:- prompt for user to choose between odd or even
-    - loop for many times and break .            
-
-failed to add while loop and break,will do next time.
-
-After some trial and error, the while loop is fixed
-- errors arose :-sum is scrambled 
-                -count is scrambled 
-                -End display even and odd scrambled
-                -So I get incorrect values, 
-                 odd & even
-*/
 #include <iostream>
 using namespace std;
     int  main() {
